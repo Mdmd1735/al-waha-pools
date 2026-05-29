@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Waha Pools | Dubai's Pool Perfectionists</title>
+    <meta name="description" content="Dubai's expert swimming pool contractors and maintenance specialists. Pool cleaning, construction, chemical balancing, equipment repair and renovation. Serving International City, Mirdif, Al Qusais & all of Dubai.">
+
+    <!-- Schema.org Local Business -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Al Waha Pools",
+        "description": "Dubai's expert swimming pool contractors. Pool construction, maintenance, cleaning, chemical balancing, equipment repair and full renovation.",
+        "url": "https://alwahapools.ae",
+        "telephone": "+971-56-600-5199",
+        "email": "info@alwahapools.ae",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dubai",
+            "addressCountry": "AE"
+        },
+        "areaServed": ["International City","Al Warsan","Mirdif","Al Khawaneej","Nad Al Hamar","Al Twar","Al Qusais","Hor Al Anz","Al Rashidiya","Dubai Silicon Oasis","Academic City","Al Mizhar"],
+        "priceRange": "AED 450–1200/month",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.5",
+            "reviewCount": "33"
+        }
+    }
+    </script>
+
+    <!-- External Resources -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        :root { --brand: #065f46; --brand-dark: #064e3b; --accent: #d97706; }
+    </style>
+</head>
+<body class="bg-white text-[#1a1a1a]">
+
+    <!-- Preloader -->
+    <div id="preloader" role="status" aria-label="Loading">
+        <div class="preloader-logo">
+            <svg viewBox="0 0 40 40" width="52" height="52" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="40" height="40" rx="10" fill="#065f46"/>
+                <text x="50%" y="53%" dominant-baseline="middle" text-anchor="middle" fill="white" font-family="Montserrat, sans-serif" font-weight="900" font-size="14">AW</text>
+            </svg>
+        </div>
+        <div class="preloader-bar"></div>
+    </div>
+
+    <div id="scroll-bar"></div>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/971566005199" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav id="site-nav">
+        <div class="flex items-center justify-between px-8 py-4 max-w-7xl mx-auto w-full">
+            <a href="index.html" class="flex items-center space-x-2">
+                <svg viewBox="0 0 40 40" width="36" height="36" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="40" height="40" rx="10" fill="#065f46"/>
+                    <text x="50%" y="53%" dominant-baseline="middle" text-anchor="middle" fill="white" font-family="Montserrat, sans-serif" font-weight="900" font-size="14">AW</text>
+                </svg>
+                <span class="brand-name text-lg font-black tracking-tighter uppercase">Al Waha <span class="font-light">Pools</span></span>
+            </a>
+            <div class="hidden md:flex items-center space-x-6 text-xs font-bold uppercase tracking-widest">
+                <a href="#services" class="nav-link hover:text-emerald-700 transition-colors duration-200 rounded">Services</a>
+                <a href="#pricing" class="nav-link hover:text-emerald-700 transition-colors duration-200 rounded">Pricing</a>
+                <a href="#results" class="nav-link hover:text-emerald-700 transition-colors duration-200 rounded">Results</a>
+                <a href="gallery.html" class="nav-link hover:text-emerald-700 transition-colors duration-200 rounded">Gallery</a>
+                <a href="#contact" class="shimmer-btn bg-[#065f46] text-white px-5 py-2 rounded-full hover:bg-[#064e3b] transition-colors duration-200">Get Free Quote</a>
+            </div>
+            <button id="nav-toggle" class="md:hidden p-2 text-[#1a1a1a]" aria-label="Open menu" aria-expanded="false">
+                <i class="fas fa-bars text-lg"></i>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="mobile-menu md:hidden flex-col items-start px-6 pb-4 space-y-3 text-sm font-bold uppercase tracking-widest border-b border-gray-100">
+            <a href="#services" class="block py-2 hover:text-emerald-700 transition-colors duration-200">Services</a>
+            <a href="#pricing" class="block py-2 hover:text-emerald-700 transition-colors duration-200">Pricing</a>
+            <a href="#results" class="block py-2 hover:text-emerald-700 transition-colors duration-200">Results</a>
+            <a href="gallery.html" class="block py-2 hover:text-emerald-700 transition-colors duration-200">Gallery</a>
+            <a href="#contact" class="inline-block bg-[#065f46] text-white px-5 py-2 rounded-full text-xs">Get Free Quote</a>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+    <!-- ── HERO ── -->
+    <header class="hero-container relative px-4 overflow-hidden">
+        <div class="max-w-7xl mx-auto w-full flex-1 flex flex-col gap-4 py-4">
+            <h1 class="hero-heading text-5xl md:text-7xl lg:text-8xl font-bold leading-none tracking-tighter">
+                <span class="hero-line-wrap"><span class="hero-word">DUBAI'S POOL</span></span>
+                <span class="hero-line-wrap"><span class="hero-word">PERFECTIONISTS</span></span>
+            </h1>
+            <div class="hero-pill w-full relative">
+                <img src="assets/images/imgi_115_photo-1693949903903-64071abdf8c2.jpg"
+                     alt="Crystal clear swimming pool maintained by Al Waha Pools Dubai"
+                     class="hero-img w-full h-full object-cover" loading="eager" width="2000" height="900">
+                <a href="#contact"
+                   class="absolute right-6 top-1/2 -translate-y-1/2 md:right-12 w-28 h-28 md:w-40 md:h-40 bg-[#d97706] rounded-full flex items-center justify-center text-center p-2 shadow-2xl cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white shimmer-btn"
+                   aria-label="Get a free estimate">
+                    <svg class="absolute w-full h-full floating-badge" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                        <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent"/>
+                        <text class="text-[10px] font-bold uppercase tracking-widest fill-white">
+                            <textPath xlink:href="#circlePath">Free estimate • Free estimate •</textPath>
+                        </text>
+                    </svg>
+                    <span class="text-2xl text-white" aria-hidden="true">→</span>
+                </a>
+            </div>
+            <div class="text-right">
+                <h2 class="hero-heading text-4xl md:text-7xl lg:text-8xl font-bold leading-none tracking-tighter uppercase">
+                    <span class="hero-line-wrap"><span class="hero-word">Pool Maintenance</span></span>
+                    <span class="hero-line-wrap"><span class="hero-word">&amp; Construction</span></span>
+                </h2>
+            </div>
+        </div>
+    </header>
+
+    <!-- ── TRUST BAR ── -->
+    <section class="bg-[#1a1a1a] py-8" aria-label="Key statistics">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="text-3xl font-black text-[#d97706] mb-1" aria-label="4.5 star Google rating">4.5 ★</div>
+                    <div class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Google Rating</div>
+                </div>
+                <div>
+                    <div class="stat-num text-3xl font-black text-[#d97706] mb-1" data-count="33" data-suffix="">33</div>
+                    <div class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Google Reviews</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-black text-[#d97706] mb-1">Fast</div>
+                    <div class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Response Time</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-black text-[#d97706] mb-1">All Dubai</div>
+                    <div class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Coverage</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <!-- placeholder services — replace with client's real service list before launch -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="mb-16">
+                <h3 class="text-sm font-bold tracking-[0.3em] text-emerald-700 uppercase mb-4">What We Do</h3>
+                <h2 class="text-4xl md:text-5xl font-black uppercase leading-tight max-w-xl">Complete Pool Care,<br>Done Right</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <div class="service-card group p-8 rounded-3xl border-2 border-gray-100 hover:border-[#065f46] transition-colors duration-200">
+                    <div class="service-icon w-12 h-12 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-200">
+                        <i class="fas fa-water text-emerald-700 group-hover:text-white transition-colors duration-200 text-lg" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-sheen"></div>
+                    <h3 class="text-lg font-bold mb-3">Regular Maintenance</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Weekly and bi-weekly visits covering full vacuum, skimming, brushing and filter checks — so your pool is always swim-ready.</p>
+                </div>
+
+                <div class="service-card group p-8 rounded-3xl border-2 border-gray-100 hover:border-[#065f46] transition-colors duration-200">
+                    <div class="service-icon w-12 h-12 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-200">
+                        <i class="fas fa-flask text-emerald-700 group-hover:text-white transition-colors duration-200 text-lg" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-sheen"></div>
+                    <h3 class="text-lg font-bold mb-3">Chemical Balancing</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Precise water chemistry testing and dosing every visit. Correct pH, chlorine and alkalinity — safe for your family, gentle on your pool.</p>
+                </div>
+
+                <div class="service-card group p-8 rounded-3xl border-2 border-gray-100 hover:border-[#065f46] transition-colors duration-200">
+                    <div class="service-icon w-12 h-12 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-200">
+                        <i class="fas fa-cog text-emerald-700 group-hover:text-white transition-colors duration-200 text-lg" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-sheen"></div>
+                    <h3 class="text-lg font-bold mb-3">Filter & Pump Repair</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Same-day diagnosis and repair of all filtration systems, pumps, heaters and automatic cleaners. All brands, all models.</p>
+                </div>
+
+                <div class="service-card group p-8 rounded-3xl border-2 border-gray-100 hover:border-[#065f46] transition-colors duration-200">
+                    <div class="service-icon w-12 h-12 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-200">
+                        <i class="fas fa-leaf text-emerald-700 group-hover:text-white transition-colors duration-200 text-lg" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-sheen"></div>
+                    <h3 class="text-lg font-bold mb-3">Green Pool Recovery</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Emergency algae treatment that restores your pool from green to crystal clear — usually within 24 to 48 hours. Results guaranteed.</p>
+                </div>
+
+                <div class="service-card group p-8 rounded-3xl border-2 border-gray-100 hover:border-[#065f46] transition-colors duration-200">
+                    <div class="service-icon w-12 h-12 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-200">
+                        <i class="fas fa-th-large text-emerald-700 group-hover:text-white transition-colors duration-200 text-lg" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-sheen"></div>
+                    <h3 class="text-lg font-bold mb-3">Tile & Surface Cleaning</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Professional tile scrubbing, waterline scale removal and surface treatment to protect the finish and keep it looking new.</p>
+                </div>
+
+                <div class="service-card group p-8 rounded-3xl border-2 border-gray-100 hover:border-[#065f46] transition-colors duration-200">
+                    <div class="service-icon w-12 h-12 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-200">
+                        <i class="fas fa-tools text-emerald-700 group-hover:text-white transition-colors duration-200 text-lg" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-sheen"></div>
+                    <h3 class="text-lg font-bold mb-3">Full Renovation</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Complete resurfacing, equipment upgrades, lighting installation and aesthetic transformations — from concept to completion.</p>
+                </div>
+
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-block bg-[#065f46] text-white px-8 py-4 rounded-full font-bold text-sm uppercase tracking-widest hover:bg-[#064e3b] transition-colors duration-200 shimmer-btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">Book a Service</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── WHY AL WAHA ── -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="mb-16 text-center">
+                <h3 class="text-sm font-bold tracking-[0.3em] text-emerald-700 uppercase mb-4">Our Promise</h3>
+                <h2 class="text-4xl md:text-5xl font-black uppercase draw-underline">Why Dubai Chooses Al Waha</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div class="why-card p-8 rounded-2xl text-center">
+                    <div class="w-16 h-16 bg-[#065f46] rounded-full flex items-center justify-center mx-auto mb-6" aria-hidden="true">
+                        <i class="fas fa-certificate text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-black text-lg mb-3 uppercase tracking-tight">Licensed Contractors</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Every technician is fully licensed and insured — giving you complete peace of mind on every single visit.</p>
+                </div>
+                <div class="why-card p-8 rounded-2xl text-center">
+                    <div class="w-16 h-16 bg-[#065f46] rounded-full flex items-center justify-center mx-auto mb-6" aria-hidden="true">
+                        <i class="fas fa-bolt text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-black text-lg mb-3 uppercase tracking-tight">Fast Response</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Message us on WhatsApp and we respond fast — 7 days a week, including weekends and public holidays.</p>
+                </div>
+                <div class="why-card p-8 rounded-2xl text-center">
+                    <div class="w-16 h-16 bg-[#065f46] rounded-full flex items-center justify-center mx-auto mb-6" aria-hidden="true">
+                        <i class="fas fa-shield-alt text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-black text-lg mb-3 uppercase tracking-tight">100% Guaranteed</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">If your pool isn't spotless after every visit, we come back at no charge. No arguments, no hidden fees — ever.</p>
+                </div>
+                <div class="why-card p-8 rounded-2xl text-center">
+                    <div class="w-16 h-16 bg-[#065f46] rounded-full flex items-center justify-center mx-auto mb-6" aria-hidden="true">
+                        <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-black text-lg mb-3 uppercase tracking-tight">Dubai Specialists</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Serving communities across all of Dubai. We know the UAE climate and what your pool needs year-round.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── BEFORE / AFTER ── -->
+    <section id="results" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <h3 class="text-sm font-bold tracking-[0.3em] text-emerald-700 uppercase mb-4 text-center">Real Results</h3>
+            <h2 class="draw-underline text-4xl font-black text-center mb-4">Results You Can See</h2>
+            <p class="text-center text-gray-600 text-sm mb-12 max-w-lg mx-auto">Every transformation is completed in a single visit. These are real pools we've rescued across Dubai.</p>
+            <div class="grid md:grid-cols-2 gap-8" id="before-after-grid">
+                <div class="relative rounded-3xl overflow-hidden shadow-xl slide-left">
+                    <div class="flex">
+                        <div class="w-1/2 relative">
+                            <img src="assets/pool%20pics/before1.jpg"
+                                 class="h-80 w-full object-cover"
+                                 alt="Pool before Al Waha professional cleaning service"
+                                 loading="lazy" width="600" height="320">
+                            <span class="absolute top-4 left-4 bg-black/50 text-white px-3 py-1 text-xs font-bold rounded" aria-hidden="true">BEFORE</span>
+                        </div>
+                        <div class="w-1/2 relative border-l-2 border-white">
+                            <img src="assets/pool%20pics/after1.jpg"
+                                 class="h-80 w-full object-cover"
+                                 alt="Pool sparkling clean after Al Waha treatment"
+                                 loading="lazy" width="600" height="320">
+                            <span class="absolute top-4 left-4 bg-[#065f46] text-white px-3 py-1 text-xs font-bold rounded" aria-hidden="true">AFTER</span>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent py-4 px-6">
+                        <p class="text-white text-xs font-bold uppercase tracking-widest">International City Villa • Green Pool Recovery • 24 Hours</p>
+                    </div>
+                </div>
+                <div class="relative rounded-3xl overflow-hidden shadow-xl slide-right">
+                    <div class="flex">
+                        <div class="w-1/2 relative">
+                            <img src="assets/pool%20pics/before2.jpg"
+                                 class="h-80 w-full object-cover"
+                                 alt="Pool before Al Waha maintenance service"
+                                 loading="lazy" width="600" height="320">
+                            <span class="absolute top-4 left-4 bg-black/50 text-white px-3 py-1 text-xs font-bold rounded" aria-hidden="true">BEFORE</span>
+                        </div>
+                        <div class="w-1/2 relative border-l-2 border-white">
+                            <img src="assets/pool%20pics/after2.jpg"
+                                 class="h-80 w-full object-cover"
+                                 alt="Pristine pool after Al Waha restoration"
+                                 loading="lazy" width="600" height="320">
+                            <span class="absolute top-4 left-4 bg-[#065f46] text-white px-3 py-1 text-xs font-bold rounded" aria-hidden="true">AFTER</span>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent py-4 px-6">
+                        <p class="text-white text-xs font-bold uppercase tracking-widest">Mirdif Community Pool • Full Maintenance • Single Visit</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-10 text-center">
+            <a href="gallery.html" class="inline-flex items-center gap-2 border-2 border-[#065f46] text-[#065f46] px-8 py-4 rounded-full font-bold text-sm uppercase tracking-widest hover:bg-[#065f46] hover:text-white transition-colors duration-200">
+                <i class="fas fa-images" aria-hidden="true"></i> View Full Gallery
+            </a>
+        </div>
+    </section>
+
+    <!-- ── PRICING ── -->
+    <section id="pricing" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-sm font-bold tracking-[0.3em] text-emerald-700 uppercase mb-4">Transparent Pricing</h3>
+                <h2 class="draw-underline text-5xl font-black mb-4 uppercase">Simple Packages</h2>
+                <p class="text-gray-600 text-sm max-w-md mx-auto">No hidden charges. No surprise bills. Choose your plan and we handle everything else.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="pricing-card border-2 border-gray-200 bg-white p-10 rounded-3xl group hover:border-[#065f46] transition-colors duration-200">
+                    <h4 class="text-xl font-bold mb-1">Essential</h4>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-6">Great for regular upkeep</p>
+                    <div class="text-4xl font-black mb-8">AED 450<span class="text-sm font-normal text-gray-600">/mo</span></div>
+                    <ul class="space-y-3 mb-10 text-sm font-medium text-gray-600" role="list">
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>1 visit per week</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Surface skimming & brushing</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Chemical testing & balancing</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Filter rinse</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Post-visit report</li>
+                    </ul>
+                    <a href="#contact" class="block w-full py-4 min-h-[44px] rounded-xl font-bold text-center bg-gray-100 group-hover:bg-[#065f46] group-hover:text-white transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">Get Started</a>
+                </div>
+
+                <div class="bg-[#1a1a1a] text-white p-10 rounded-3xl shadow-2xl relative overflow-hidden">
+                    <div class="absolute top-6 right-6 bg-[#d97706] text-white text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full">Most Popular</div>
+                    <h4 class="text-xl font-bold mb-1">Professional</h4>
+                    <p class="text-xs text-gray-400 uppercase tracking-widest mb-6">For pools that need to impress</p>
+                    <div class="text-4xl font-black mb-8 text-[#d97706]">AED 850<span class="text-sm font-normal text-gray-400">/mo</span></div>
+                    <ul class="space-y-3 mb-10 text-sm" role="list">
+                        <li><i class="fas fa-check text-[#d97706] mr-2" aria-hidden="true"></i>2 visits per week</li>
+                        <li><i class="fas fa-check text-[#d97706] mr-2" aria-hidden="true"></i>Full vacuuming & scrub</li>
+                        <li><i class="fas fa-check text-[#d97706] mr-2" aria-hidden="true"></i>Tile & waterline cleaning</li>
+                        <li><i class="fas fa-check text-[#d97706] mr-2" aria-hidden="true"></i>Chemical dosing & balancing</li>
+                        <li><i class="fas fa-check text-[#d97706] mr-2" aria-hidden="true"></i>Filter backwash</li>
+                        <li><i class="fas fa-check text-[#d97706] mr-2" aria-hidden="true"></i>Equipment health check</li>
+                        <li><i class="fas fa-check text-[#d97706] mr-2" aria-hidden="true"></i>Priority WhatsApp support</li>
+                    </ul>
+                    <a href="#contact" class="block w-full py-4 min-h-[44px] rounded-xl font-bold text-center bg-[#d97706] text-white hover:bg-amber-600 transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-[#1a1a1a] focus-visible:ring-offset-2">Choose Professional</a>
+                </div>
+
+                <div class="pricing-card border-2 border-gray-200 bg-white p-10 rounded-3xl group hover:border-[#065f46] transition-colors duration-200">
+                    <h4 class="text-xl font-bold mb-1">Pool Manager</h4>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-6">Total hands-off management</p>
+                    <div class="text-4xl font-black mb-8">AED 1,200<span class="text-sm font-normal text-gray-600">/mo</span></div>
+                    <ul class="space-y-3 mb-10 text-sm font-medium text-gray-600" role="list">
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Daily monitoring</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Unlimited visits</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Full equipment maintenance</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Green pool guarantee</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Quarterly deep clean</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>Dedicated technician</li>
+                        <li><i class="fas fa-check text-emerald-700 mr-2" aria-hidden="true"></i>24hr emergency response</li>
+                    </ul>
+                    <a href="#contact" class="block w-full py-4 min-h-[44px] rounded-xl font-bold text-center bg-gray-100 group-hover:bg-[#065f46] group-hover:text-white transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">Get Started</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ── -->
+    <section class="py-24 bg-white" id="reviews">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-sm font-bold tracking-[0.3em] text-emerald-700 uppercase mb-4">Client Reviews</h3>
+                <h2 class="draw-underline text-4xl font-black uppercase">What Dubai Is Saying</h2>
+                <div class="flex items-center justify-center gap-2 mt-8">
+                    <span class="text-yellow-400 text-lg">★★★★★</span>
+                    <span class="font-black text-lg">4.5</span>
+                    <span class="text-gray-400 text-sm">· 33 reviews on Google</span>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 reviews-grid">
+
+                <div class="testimonial-card reveal-card bg-gray-50 rounded-3xl p-8" style="--delay:0ms">
+                    <div class="text-yellow-400 mb-4 text-sm" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic flex-1">"I would definitely recommend this team to you. Excellent working, good job. All the staff are very friendly."</p>
+                    <div class="flex items-center gap-3">
+                        <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="flex-shrink-0 rounded-full">
+                            <circle cx="20" cy="20" r="20" fill="#065f46"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-family="Montserrat,sans-serif" font-weight="700" font-size="13">DD</text>
+                        </svg>
+                        <div>
+                            <div class="font-black text-sm uppercase tracking-widest">Dirty Devil</div>
+                            <div class="text-xs text-gray-500 mt-0.5">Google Review · a year ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-card bg-gray-50 rounded-3xl p-8" style="--delay:100ms">
+                    <div class="text-yellow-400 mb-4 text-sm" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic">"Good service provided. Thanks team."</p>
+                    <div class="flex items-center gap-3">
+                        <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="flex-shrink-0 rounded-full">
+                            <circle cx="20" cy="20" r="20" fill="#d97706"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-family="Montserrat,sans-serif" font-weight="700" font-size="13">II</text>
+                        </svg>
+                        <div>
+                            <div class="font-black text-sm uppercase tracking-widest">Irshad Iak</div>
+                            <div class="text-xs text-gray-500 mt-0.5">Google Review · 2 years ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-card bg-gray-50 rounded-3xl p-8" style="--delay:200ms">
+                    <div class="text-yellow-400 mb-4 text-sm" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic">"Good service and excellent."</p>
+                    <div class="flex items-center gap-3">
+                        <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="flex-shrink-0 rounded-full">
+                            <circle cx="20" cy="20" r="20" fill="#065f46"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-family="Montserrat,sans-serif" font-weight="700" font-size="13">HF</text>
+                        </svg>
+                        <div>
+                            <div class="font-black text-sm uppercase tracking-widest">Hiba Fathima</div>
+                            <div class="text-xs text-gray-500 mt-0.5">Google Review · 4 years ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-card bg-gray-50 rounded-3xl p-8" style="--delay:80ms">
+                    <div class="text-yellow-400 mb-4 text-sm" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic">"Good service and responsive."</p>
+                    <div class="flex items-center gap-3">
+                        <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="flex-shrink-0 rounded-full">
+                            <circle cx="20" cy="20" r="20" fill="#d97706"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-family="Montserrat,sans-serif" font-weight="700" font-size="13">JJ</text>
+                        </svg>
+                        <div>
+                            <div class="font-black text-sm uppercase tracking-widest">Jumana Jabin</div>
+                            <div class="text-xs text-gray-500 mt-0.5">Google Review · 4 years ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-card bg-gray-50 rounded-3xl p-8" style="--delay:180ms">
+                    <div class="text-yellow-400 mb-4 text-sm" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic">"Super service, good technicians."</p>
+                    <div class="flex items-center gap-3">
+                        <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="flex-shrink-0 rounded-full">
+                            <circle cx="20" cy="20" r="20" fill="#065f46"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-family="Montserrat,sans-serif" font-weight="700" font-size="13">A</text>
+                        </svg>
+                        <div>
+                            <div class="font-black text-sm uppercase tracking-widest">Ashraf</div>
+                            <div class="text-xs text-gray-500 mt-0.5">Google Review · 4 years ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-card bg-gray-50 rounded-3xl p-8" style="--delay:280ms">
+                    <div class="text-yellow-400 mb-4 text-sm" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic">"Professional team 👍 Great work, very satisfied with the results."</p>
+                    <div class="flex items-center gap-3">
+                        <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="flex-shrink-0 rounded-full">
+                            <circle cx="20" cy="20" r="20" fill="#d97706"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-family="Montserrat,sans-serif" font-weight="700" font-size="13">JM</text>
+                        </svg>
+                        <div>
+                            <div class="font-black text-sm uppercase tracking-widest">Jithu Mon</div>
+                            <div class="text-xs text-gray-500 mt-0.5">Google Review · 4 years ago</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-10 text-center">
+                <a href="https://www.google.com/maps/place/Al+Waha+Al+Wardeya+Swimming+Pool+UAE" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 text-sm font-bold text-[#065f46] hover:text-[#064e3b] transition-colors duration-200 uppercase tracking-widest">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#065f46" opacity=".2"/><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" stroke="#065f46" stroke-width="1.5" fill="none"/></svg>
+                    See All 33 Reviews on Google →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SERVICE AREAS ── -->
+    <section class="py-16 bg-[#1a1a1a] text-white">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 text-center">
+            <h3 class="text-sm font-bold tracking-[0.3em] text-[#d97706] uppercase mb-4">Coverage</h3>
+            <h2 class="draw-underline text-3xl font-black uppercase mb-10">Serving All of Dubai</h2>
+            <div class="area-tags-wrap flex flex-wrap justify-center gap-3" role="list" aria-label="Service areas">
+                <span role="listitem" style="--i:0" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">International City</span>
+                <span role="listitem" style="--i:1" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Al Warsan</span>
+                <span role="listitem" style="--i:2" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Mirdif</span>
+                <span role="listitem" style="--i:3" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Al Khawaneej</span>
+                <span role="listitem" style="--i:4" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Nad Al Hamar</span>
+                <span role="listitem" style="--i:5" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Al Twar</span>
+                <span role="listitem" style="--i:6" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Al Qusais</span>
+                <span role="listitem" style="--i:7" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Hor Al Anz</span>
+                <span role="listitem" style="--i:8" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Al Rashidiya</span>
+                <span role="listitem" style="--i:9" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Dubai Silicon Oasis</span>
+                <span role="listitem" style="--i:10" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Academic City</span>
+                <span role="listitem" style="--i:11" class="area-pill px-4 py-2 border border-gray-700 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300 hover:border-[#d97706] hover:text-[#d97706] transition-colors duration-200 cursor-default">Al Mizhar</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CONTACT / CTA ── -->
+    <section id="contact" class="py-24 bg-[#065f46]">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+
+                <!-- Left: copy -->
+                <div class="text-white">
+                    <p class="text-sm font-bold tracking-[0.3em] text-emerald-300 uppercase mb-4">Get In Touch</p>
+                    <h2 class="text-4xl md:text-5xl font-black uppercase leading-tight mb-6">
+                        Ready for a<br>Perfect Pool?
+                    </h2>
+                    <p class="text-emerald-100 leading-relaxed mb-8 max-w-sm">Get your free quote in under 2 minutes. No commitment, no hidden fees — just a clear price and a cleaner pool.</p>
+
+                    <!-- Trust badges -->
+                    <div class="flex flex-wrap gap-4 mb-10">
+                        <div class="flex items-center gap-2 bg-white/10 rounded-full px-4 py-2">
+                            <i class="fas fa-bolt text-[#d97706] text-xs" aria-hidden="true"></i>
+                            <span class="text-xs font-bold uppercase tracking-widest text-white">Same-day response</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/10 rounded-full px-4 py-2">
+                            <i class="fas fa-calendar-check text-[#d97706] text-xs" aria-hidden="true"></i>
+                            <span class="text-xs font-bold uppercase tracking-widest text-white">7 days a week</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/10 rounded-full px-4 py-2">
+                            <i class="fas fa-shield-alt text-[#d97706] text-xs" aria-hidden="true"></i>
+                            <span class="text-xs font-bold uppercase tracking-widest text-white">Free quote</span>
+                        </div>
+                    </div>
+
+                    <!-- Primary CTA -->
+                    <a href="https://wa.me/971566005199?text=Hi%20Al%20Waha%20Pools%2C%20I'd%20like%20a%20free%20quote%20for%20my%20pool."
+                       target="_blank" rel="noopener noreferrer"
+                       class="shimmer-btn inline-flex items-center gap-3 bg-[#25d366] text-white px-8 py-4 rounded-full font-bold text-sm uppercase tracking-widest hover:bg-[#1ebe5d] transition-colors duration-200 shadow-lg">
+                        <i class="fab fa-whatsapp text-xl" aria-hidden="true"></i>
+                        WhatsApp Us Now
+                    </a>
+                </div>
+
+                <!-- Right: contact tiles -->
+                <div class="space-y-4">
+                    <a href="https://wa.me/971566005199?text=Hi%20Al%20Waha%20Pools%2C%20I'd%20like%20a%20free%20quote%20for%20my%20pool."
+                       target="_blank" rel="noopener noreferrer"
+                       class="contact-tile flex items-center gap-5 p-5 bg-white/10 hover:bg-white/20 rounded-2xl group">
+                        <div class="w-12 h-12 bg-[#25d366] rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i class="fab fa-whatsapp text-white text-xl" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <p class="text-[10px] font-bold uppercase tracking-widest text-emerald-300 mb-0.5">WhatsApp</p>
+                            <p class="font-black text-white text-lg">056 600 5199</p>
+                        </div>
+                        <i class="fas fa-arrow-right text-white/40 ml-auto group-hover:text-white transition-colors duration-200" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="tel:+971566005199"
+                       class="contact-tile flex items-center gap-5 p-5 bg-white/10 hover:bg-white/20 rounded-2xl group">
+                        <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-phone text-white text-lg" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <p class="text-[10px] font-bold uppercase tracking-widest text-emerald-300 mb-0.5">Call Us</p>
+                            <p class="font-black text-white text-lg">056 600 5199</p>
+                        </div>
+                        <i class="fas fa-arrow-right text-white/40 ml-auto group-hover:text-white transition-colors duration-200" aria-hidden="true"></i>
+                    </a>
+
+                    <div class="contact-tile flex items-center gap-5 p-5 bg-white/10 rounded-2xl">
+                        <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-envelope text-white text-lg" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <p class="text-[10px] font-bold uppercase tracking-widest text-emerald-300 mb-0.5">Email</p>
+                            <!-- PLACEHOLDER — confirm real email before launch -->
+                            <p class="font-bold text-white">info@alwahapools.ae</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-tile flex items-center gap-5 p-5 bg-white/10 rounded-2xl">
+                        <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-map-marker-alt text-[#d97706] text-lg" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <p class="text-[10px] font-bold uppercase tracking-widest text-emerald-300 mb-0.5">Location</p>
+                            <p class="font-bold text-white">Serving All of Dubai, UAE</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- STICKY MOBILE CTA -->
+    <div id="mobile-cta" class="fixed bottom-0 left-0 right-0 z-40 md:hidden flex border-t border-gray-200" style="background:white;box-shadow:0 -4px 24px rgba(0,0,0,0.10);" role="navigation" aria-label="Quick contact">
+        <a href="https://wa.me/971566005199" target="_blank" rel="noopener noreferrer" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 border-r border-gray-100 active:bg-gray-50">
+            <i class="fab fa-whatsapp text-sm text-green-500" aria-hidden="true"></i>
+            <span class="text-[9px] font-black uppercase tracking-widest text-green-600">WhatsApp</span>
+        </a>
+        <a href="tel:+971566005199" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 border-r border-gray-100 active:bg-gray-50">
+            <i class="fas fa-phone text-sm" style="color:#065f46" aria-hidden="true"></i>
+            <span class="text-[9px] font-black uppercase tracking-widest" style="color:#065f46">Call</span>
+        </a>
+        <a href="#contact" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 text-white" style="background:#065f46">
+            <i class="fas fa-comment-dots text-sm" aria-hidden="true"></i>
+            <span class="text-[9px] font-black uppercase tracking-widest">Get Quote</span>
+        </a>
+    </div>
+
+    <!-- ── FOOTER ── -->
+    <footer class="bg-[#1a1a1a] text-white py-14 px-4 md:px-8 pb-24 md:pb-14">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-10 mb-10">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg viewBox="0 0 40 40" width="32" height="32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <rect width="40" height="40" rx="10" fill="#065f46"/>
+                            <text x="50%" y="53%" dominant-baseline="middle" text-anchor="middle" fill="white" font-family="Montserrat, sans-serif" font-weight="900" font-size="14">AW</text>
+                        </svg>
+                        <span class="font-black tracking-tighter uppercase text-sm">Al Waha <span class="font-light">Pools</span></span>
+                    </div>
+                    <p class="text-sm text-gray-400 leading-relaxed">Dubai's expert swimming pool contractors and maintenance specialists. Your oasis, perfected — 7 days a week.</p>
+                </div>
+                <div>
+                    <h4 class="font-black uppercase tracking-widest text-xs mb-5 text-gray-300">Services</h4>
+                    <ul class="space-y-2 text-sm text-gray-400" role="list">
+                        <li>Regular Maintenance</li>
+                        <li>Chemical Balancing</li>
+                        <li>Filter & Pump Repair</li>
+                        <li>Green Pool Recovery</li>
+                        <li>Tile & Surface Cleaning</li>
+                        <li>Full Renovation</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-black uppercase tracking-widest text-xs mb-5 text-gray-300">Contact</h4>
+                    <ul class="space-y-3 text-sm text-gray-400" role="list">
+                        <li><i class="fab fa-whatsapp mr-2 text-green-400" aria-hidden="true"></i><a href="https://wa.me/971566005199" class="hover:text-white transition-colors">WhatsApp Us</a></li>
+                        <li><i class="fas fa-phone mr-2" aria-hidden="true"></i>056 600 5199</li>
+                        <!-- PLACEHOLDER — confirm real email before launch -->
+                        <li><i class="fas fa-envelope mr-2" aria-hidden="true"></i>info@alwahapools.ae</li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-[#d97706]" aria-hidden="true"></i>Serving all of Dubai, UAE</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-[10px] font-bold text-gray-600 uppercase tracking-[0.4em]">
+                © 2025 Al Waha Pools &nbsp;•&nbsp; Dubai, UAE &nbsp;•&nbsp; All Rights Reserved
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+    // ── 1. HERO HEADLINE — GSAP clip reveal ──────────────────────────────────
+    window.addEventListener('load', function() {
+        if (typeof gsap !== 'undefined') {
+            gsap.from('.hero-word', {
+                y: '105%',
+                opacity: 0,
+                stagger: 0.14,
+                duration: 0.95,
+                ease: 'power3.out',
+                delay: 0.3
+            });
+        }
+    });
+
+    // ── 2. NAVBAR — frosted glass on scroll ──────────────────────────────────
+    var siteNav = document.getElementById('site-nav');
+    window.addEventListener('scroll', function() {
+        siteNav.classList.toggle('scrolled', window.scrollY > 80);
+    }, { passive: true });
+
+    // ── 3. STATS — counter animation (IntersectionObserver) ──────────────────
+    var statsDone = false;
+    var statsSection = document.querySelector('[aria-label="Key statistics"]');
+    if (statsSection) {
+        new IntersectionObserver(function(entries, obs) {
+            if (entries[0].isIntersecting && !statsDone) {
+                statsDone = true;
+                obs.disconnect();
+                document.querySelectorAll('.stat-num').forEach(function(el) {
+                    var target = parseInt(el.dataset.count, 10);
+                    var suffix = el.dataset.suffix || '';
+                    var startTime = null;
+                    var duration = 1400;
+                    function step(ts) {
+                        if (!startTime) startTime = ts;
+                        var progress = Math.min((ts - startTime) / duration, 1);
+                        var ease = 1 - Math.pow(1 - progress, 3);
+                        el.textContent = Math.round(ease * target) + suffix;
+                        if (progress < 1) requestAnimationFrame(step);
+                    }
+                    requestAnimationFrame(step);
+                });
+            }
+        }, { threshold: 0.5 }).observe(statsSection);
+    }
+
+    // ── 4. SERVICE CARDS — 3D tilt + glossy sheen on hover ───────────────────
+    document.querySelectorAll('.service-card').forEach(function(card) {
+        var sheen = card.querySelector('.card-sheen');
+        if (!sheen) {
+            sheen = document.createElement('div');
+            sheen.className = 'card-sheen';
+            card.appendChild(sheen);
+        }
+        card.addEventListener('mousemove', function(e) {
+            var rect = card.getBoundingClientRect();
+            var x = (e.clientX - rect.left) / rect.width - 0.5;
+            var y = (e.clientY - rect.top)  / rect.height - 0.5;
+            card.style.transition = 'box-shadow 0.08s ease, border-color 0.2s ease';
+            card.style.transform = 'perspective(600px) rotateY(' + (x * 12) + 'deg) rotateX(' + (-y * 12) + 'deg) scale(1.02)';
+            card.style.boxShadow = '0 24px 48px rgba(0,0,0,0.10), ' + (-x * 18) + 'px ' + (-y * 18) + 'px 36px rgba(6,95,70,0.07)';
+            sheen.style.opacity = '1';
+            sheen.style.background = 'radial-gradient(circle at ' + ((x + 0.5) * 100) + '% ' + ((y + 0.5) * 100) + '%, rgba(255,255,255,0.17) 0%, transparent 58%)';
+        }, { passive: true });
+        card.addEventListener('mouseleave', function() {
+            card.style.transition = 'transform 0.38s ease, box-shadow 0.28s ease, border-color 0.2s ease';
+            card.style.transform = '';
+            card.style.boxShadow = '';
+            sheen.style.opacity = '0';
+            setTimeout(function() { card.style.transition = ''; }, 400);
+        });
+    });
+
+    // ── 5. MOBILE MENU ────────────────────────────────────────────────────────
+    var navToggle = document.getElementById('nav-toggle');
+    if (navToggle) {
+        navToggle.addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('open');
+        });
+    }
+
+    // ── 6. SCROLL PROGRESS BAR ───────────────────────────────────────────────
+    var scrollBar = document.getElementById('scroll-bar');
+    window.addEventListener('scroll', function() {
+        var pct = (document.documentElement.scrollTop /
+            (document.documentElement.scrollHeight - document.documentElement.clientHeight)) * 100;
+        scrollBar.style.width = pct + '%';
+    }, { passive: true });
+
+    // ── 7. SECTION HEADINGS — underline draw on scroll ───────────────────────
+    var headingObs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                headingObs.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.4 });
+    document.querySelectorAll('.draw-underline').forEach(function(el) {
+        headingObs.observe(el);
+    });
+
+    // ── 8. PRELOADER — dismiss on window load ────────────────────────────────
+    window.addEventListener('load', function() {
+        var pl = document.getElementById('preloader');
+        if (pl) setTimeout(function() { pl.classList.add('done'); }, 200);
+    });
+    setTimeout(function() {
+        var pl = document.getElementById('preloader');
+        if (pl) pl.classList.add('done');
+    }, 3000);
+
+    // ── 9. REVIEW CARDS — staggered fade-up on scroll ────────────────────────
+    var reviewsGrid = document.querySelector('.reviews-grid');
+    if (reviewsGrid) {
+        new IntersectionObserver(function(entries, obs) {
+            if (entries[0].isIntersecting) {
+                reviewsGrid.querySelectorAll('.reveal-card').forEach(function(card) {
+                    card.classList.add('visible');
+                });
+                obs.disconnect();
+            }
+        }, { threshold: 0.1 }).observe(reviewsGrid);
+    }
+
+    // ── 10. BEFORE/AFTER — slide in from sides on scroll ─────────────────────
+    var baGrid = document.getElementById('before-after-grid');
+    if (baGrid) {
+        new IntersectionObserver(function(entries, obs) {
+            if (entries[0].isIntersecting) {
+                baGrid.querySelectorAll('.slide-left, .slide-right').forEach(function(el) {
+                    el.classList.add('visible');
+                });
+                obs.disconnect();
+            }
+        }, { threshold: 0.2 }).observe(baGrid);
+    }
+
+    // ── 12. COVERAGE PILLS — staggered scale-in on scroll ─────────────────────
+    var pillObs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.querySelectorAll('.area-pill').forEach(function(pill) {
+                    pill.classList.add('visible');
+                });
+                pillObs.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('.area-tags-wrap').forEach(function(wrap) {
+        pillObs.observe(wrap);
+    });
+    </script>
+
+</body>
+</html>
